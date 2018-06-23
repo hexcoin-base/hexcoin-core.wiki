@@ -5,4 +5,4 @@
 and
 `sudo apt-get install libdb-dev libdb++-dev libboost-all-dev libminiupnpc-dev libminiupnpc-dev libevent-dev libcrypto++-dev libgmp3-dev`
 4. create `obj/` folder in `src/` (see https://github.com/hexcoin-base/hexcoin-core/issues/1)
-5. run `make -f makefile.unix RELEASE=1` in src/ folder
+5. run `make -f makefile.unix RELEASE=1` in `src/` folder
